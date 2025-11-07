@@ -1,0 +1,36 @@
+.loading-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: center;
+  inline-size: 12.5rem;
+  padding: 1.25rem;
+  background-color: var(--color-surface);
+  border-radius: 0.625rem;
+  color: #fff;
+  z-index: 9999;
+}
+
+.loading-text {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.loading-bar {
+  inline-size: 100%;
+  block-size: 0.625rem;
+  background-color: #131b25;
+  border-radius: 0.3125rem;
+  overflow: hidden;
+  margin-block-start: 0.625rem;
+}
+
+.progress {
+  block-size: 100%;
+  background-color: var(--color-neutral-900);
+  transition: inline-size 0.1s;
+}
